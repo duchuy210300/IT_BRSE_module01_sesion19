@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: grid;
+    place-items: center;
+    background-color: #f1f1f1;
+    padding: 20px;
+}
+.form{
+    margin: 0;
+    width: 720px;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: self-start;
+    gap: 20px;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 35px;
+
+}
+.form h1 {
+    width: 100%;
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 62px;
+}
+.form label {
+    display: block;
+    color: #555;
+    font-size: 32px;
+}
+
+.input {
+    display: block;
+    width: 100%;
+    padding: 18px 20px;
+    border: 3px solid #ccc;
+    border-radius: 15px;
+    background-color: #ffffff;
+    font-size: 32px;
+}
+.submit {
+    width: 100%;
+    padding: 18px;
+    border: none;
+    border-radius: 15px;
+    background-color: #007bff;
+    color: #fff;
+    font-family: inherit;
+    font-size: 30px;
+    cursor: pointer;
+}
+.submit:hover {
+    background-color: red;
+
+}
+p{
+    display:none;
+    font-size: 16px;
+    color: red;
+}
+.footer{
+    width: 100%;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+}
+.footer span{
+    font-size: 26px;
+    text-align: center;
+}
+.footer a{
+    text-align: center;
+    text-decoration: none;
+    font-size: 26px;
+}
+.footer a:hover{
+    color: red;
+}
+.showPassword{
+    border-radius: 5px;
+
+}
+.remember{
+    width: 30px;
+    height: 30px;
+}

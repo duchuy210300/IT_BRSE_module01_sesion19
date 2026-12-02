@@ -4,8 +4,41 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <link rel="stylesheet" href="./exercise03.css" />
   </head>
   <body>
+    <form class="form">
+      <h1>Login</h1>
+      <label for="email">Email:</label>
+      <input
+        class="input"
+        id="email"
+        type="email"
+        placeholder="Enter your email address"
+      />
+      <p class="edone">Email chưa được đăng kí</p>
+      <label for="password">Password:</label>
+      <input
+        class="input"
+        id="password"
+        type="password"
+        placeholder="Enter your password"
+      />
+      <p class="pdone">Sai mật khẩu</p>
+      <button class="showPassword">Hiện mật khẩu</button>
+
+      <label>
+        <input type="checkbox" class="remember" />
+        Ghi nhớ tài khoản trong 24 giờ
+      </label>
+
+      <button class="submit" type="submit">Login</button>
+      <div class="footer">
+        <a target="_blank" href="none">Forgot password?</a>
+        <span>or</span>
+        <a target="_blank" href="none">SignUp</a>
+      </div>
+    </form>
     <script src="./exercise03.js"></script>
   </body>
 </html>

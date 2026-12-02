@@ -28,12 +28,12 @@ form.addEventListener("submit",function(event){
     }
     if(password === ""){
         passwordInput.placeholder = "Mật khẩu không được bỏ trống";
-        password.focus();
+        passwordInput.focus();
          return;
     }
     if(comfirmPasswod === ""){
         comfirmPasswordInput.placeholder = "Mật khẩu không được bỏ trống";
-        comfirmPasswod.focus();
+        comfirmPasswordInput.focus();
          return;
     }
 
